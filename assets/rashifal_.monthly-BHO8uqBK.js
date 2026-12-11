@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-NZYk81nU.js";import{c as t}from"./tools-9EcnJa1l.js";var n=e(),r=()=>(0,n.jsx)(t,{period:`monthly`});export{r as component};
