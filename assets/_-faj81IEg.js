@@ -1,1 +1,0 @@
-import{H as e}from"./index-BIs-Z6iT.js";var t=e;export{t as component};
