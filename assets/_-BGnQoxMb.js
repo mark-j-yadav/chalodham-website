@@ -1,1 +1,0 @@
-import{R as e}from"./index-BCldl3Ia.js";var t=e;export{t as component};

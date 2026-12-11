@@ -1,0 +1,1 @@
+import{i as e}from"./tools-C5PAr78h.js";var t=e;export{t as component};

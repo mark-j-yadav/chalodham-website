@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-NZYk81nU.js";import{c as t}from"./tools-C5PAr78h.js";var n=e(),r=()=>(0,n.jsx)(t,{period:`daily`});export{r as component};

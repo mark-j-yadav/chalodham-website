@@ -30,7 +30,7 @@ if ($plan === "report" && !cd_chart_valid($chart)) {
   echo json_encode(["ok" => false, "error" => "chart"]);
   exit;
 }
-$amount = $plan === "report" ? 29900 : ($plan === "family" ? 9900 : 2900);
+$amount = $plan === "report" ? 1900 : ($plan === "family" ? 9900 : 2900);
 $notes = ["product" => $plan === "report" ? "kundli_report" : ($plan === "family" ? "kundli_family" : "kundli_single")];
 if ($plan === "report") {
   $notes["chart_hash"] = cd_chart_hash($chart);

@@ -77,7 +77,7 @@ if (
   $paidOrder !== $order
   || $currency !== "INR"
   || $status !== "captured"
-  || $amount !== 29900
+  || $amount !== 1900
   || (string) ($notes["product"] ?? "") !== "kundli_report"
   || $orderHash === ""
   || !hash_equals($orderHash, $hash)
@@ -112,7 +112,7 @@ $token = bin2hex(random_bytes(32));
 $insert = $db->prepare(
   "INSERT INTO kundli_reports
     (payment_id, order_id, chart_hash, access_token, person_name, gender, birth_date, birth_time, city, lat, lng, amount_paise)
-   VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 29900)"
+   VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 1900)"
 );
 try {
   $insert->execute([
