@@ -1,0 +1,1 @@
+import{s as e}from"./tools-RDBs_Rad.js";var t=e;export{t as component};
