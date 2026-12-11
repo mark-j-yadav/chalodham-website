@@ -1,1 +1,0 @@
-import{l as e}from"./tools-1Y28WMn2.js";var t=e;export{t as component};
