@@ -1,1 +1,0 @@
-import{s as e}from"./tools-Ci2977ck.js";var t=e;export{t as component};

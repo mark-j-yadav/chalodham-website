@@ -35,7 +35,7 @@ function cd_rate_limit(string $bucket, int $max, int $window): bool
 
 function cd_amount_allowed(int $paise): bool
 {
-  if ($paise === 2900 || $paise === 9900) {
+  if ($paise === 2900 || $paise === 9900 || $paise === 29900) {
     return true;
   }
   return $paise >= 49900 && $paise <= 49900 * 5 && $paise % 49900 === 0;

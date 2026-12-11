@@ -22,14 +22,14 @@ if (!cd_rate_limit("kundli_order", 8, 600)) {
 
 $cfg = require __DIR__ . "/razorpay-config.php";
 $json = json_decode(file_get_contents("php://input") ?: "{}", true);
-$plan = is_array($json) && (($json["plan"] ?? "") === "family") ? "family" : "single";
-$amount = $plan === "family" ? 9900 : 2900;
+$plan = is_array($json) && in_array($json["plan"] ?? "", ["family", "report"], true) ? $json["plan"] : "single";
+$amount = $plan === "report" ? 29900 : ($plan === "family" ? 9900 : 2900);
 $payload = json_encode([
   "amount" => $amount,
   "currency" => $cfg["currency"],
   "receipt" => "kundli_" . $plan . "_" . time(),
   "payment_capture" => 1,
-  "notes" => ["product" => $plan === "family" ? "kundli_family" : "kundli_single"],
+  "notes" => ["product" => $plan === "report" ? "kundli_report" : ($plan === "family" ? "kundli_family" : "kundli_single")],
 ]);
 
 $ch = curl_init("https://api.razorpay.com/v1/orders");
