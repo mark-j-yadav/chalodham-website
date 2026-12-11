@@ -1,0 +1,1 @@
+import{o as e}from"./tools-BOOMxMHT.js";var t=e;export{t as component};
