@@ -1,0 +1,1 @@
+import{l as e}from"./tools-CY2A9ns-.js";var t=e;export{t as component};

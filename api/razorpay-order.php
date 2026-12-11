@@ -9,6 +9,7 @@ if ($_SERVER["REQUEST_METHOD"] !== "POST") {
 }
 
 require __DIR__ . "/guard.php";
+require __DIR__ . "/db.php";
 if (!cd_allow_origin()) {
   http_response_code(403);
   echo json_encode(["ok" => false, "error" => "origin"]);
@@ -23,13 +24,23 @@ if (!cd_rate_limit("kundli_order", 8, 600)) {
 $cfg = require __DIR__ . "/razorpay-config.php";
 $json = json_decode(file_get_contents("php://input") ?: "{}", true);
 $plan = is_array($json) && in_array($json["plan"] ?? "", ["family", "report"], true) ? $json["plan"] : "single";
+$chart = is_array($json) && is_array($json["chart"] ?? null) ? $json["chart"] : [];
+if ($plan === "report" && !cd_chart_valid($chart)) {
+  http_response_code(400);
+  echo json_encode(["ok" => false, "error" => "chart"]);
+  exit;
+}
 $amount = $plan === "report" ? 29900 : ($plan === "family" ? 9900 : 2900);
+$notes = ["product" => $plan === "report" ? "kundli_report" : ($plan === "family" ? "kundli_family" : "kundli_single")];
+if ($plan === "report") {
+  $notes["chart_hash"] = cd_chart_hash($chart);
+}
 $payload = json_encode([
   "amount" => $amount,
   "currency" => $cfg["currency"],
   "receipt" => "kundli_" . $plan . "_" . time(),
   "payment_capture" => 1,
-  "notes" => ["product" => $plan === "report" ? "kundli_report" : ($plan === "family" ? "kundli_family" : "kundli_single")],
+  "notes" => $notes,
 ]);
 
 $ch = curl_init("https://api.razorpay.com/v1/orders");

@@ -1,0 +1,6 @@
+<Files "razorpay-config.php">
+  Require all denied
+</Files>
+<Files "db-config.php">
+  Require all denied
+</Files>
