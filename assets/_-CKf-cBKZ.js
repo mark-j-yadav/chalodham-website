@@ -1,0 +1,1 @@
+import{H as e}from"./index-BFtOinMT.js";var t=e;export{t as component};
