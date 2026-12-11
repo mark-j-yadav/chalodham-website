@@ -1,1 +1,0 @@
-import{s as e}from"./tools-OnrjRkP9.js";var t=e;export{t as component};
