@@ -1,0 +1,1 @@
+import{i as e}from"./tools-Covn9z2z.js";var t=e;export{t as component};
