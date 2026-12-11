@@ -1,0 +1,1 @@
+import{t as e}from"./utils-DoQ5vRtI.js";import{t}from"./jsx-runtime-NZYk81nU.js";var n=t();function r({className:t,alt:r,priority:i,...a}){return(0,n.jsx)(`img`,{alt:r??``,loading:i?`eager`:`lazy`,decoding:`async`,fetchPriority:i?`high`:`auto`,className:e(`outline outline-1 -outline-offset-1 outline-ink/10`,t),...a})}export{r as t};
