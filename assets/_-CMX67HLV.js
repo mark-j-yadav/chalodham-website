@@ -1,1 +1,0 @@
-import{R as e}from"./index-CPiqgdKK.js";var t=e;export{t as component};
