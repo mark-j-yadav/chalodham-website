@@ -1,0 +1,1 @@
+import{K as e}from"./index-DH4mgJcu.js";var t=e;export{t as component};

@@ -1,1 +1,0 @@
-import{K as e}from"./index-DxRyP18E.js";var t=e;export{t as component};
