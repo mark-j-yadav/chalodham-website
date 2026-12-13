@@ -21,6 +21,9 @@ RewriteCond %{REQUEST_FILENAME} -f [OR]
 RewriteCond %{REQUEST_FILENAME} -d
 RewriteRule ^ - [L]
 
+RewriteRule ^blog/hi/([a-z0-9-]{3,160})/?$ /api/blog-render.php?lang=hi&slug=$1 [L,QSA]
+RewriteRule ^blog/([a-z0-9-]{3,160})/?$ /api/blog-render.php?lang=en&slug=$1 [L,QSA]
+
 DirectoryIndex index.html
 
 <IfModule mod_expires.c>
@@ -30,4 +33,5 @@ DirectoryIndex index.html
   ExpiresByType image/jpeg "access plus 30 days"
   ExpiresByType image/png "access plus 30 days"
   ExpiresByType image/svg+xml "access plus 30 days"
+  ExpiresByType image/webp "access plus 30 days"
 </IfModule>

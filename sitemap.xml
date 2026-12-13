@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url><loc>https://chalodham.in/</loc><lastmod>2026-11-09</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://chalodham.in/taxi</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://chalodham.in/packages</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
@@ -42,4 +42,28 @@
   <url><loc>https://chalodham.in/contact</loc><priority>0.5</priority></url>
   <url><loc>https://chalodham.in/privacy-policy</loc><priority>0.2</priority></url>
   <url><loc>https://chalodham.in/terms</loc><priority>0.2</priority></url>
+  <url>
+    <loc>https://chalodham.in/blog</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://chalodham.in/blog/mehandipur-balaji-travel-guide</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://chalodham.in/blog/mehandipur-balaji-travel-guide"/>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://chalodham.in/blog/hi/mehandipur-balaji-yatra-guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chalodham.in/blog/mehandipur-balaji-travel-guide"/>
+  </url>
+  <url>
+    <loc>https://chalodham.in/blog/hi/mehandipur-balaji-yatra-guide</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="hi-IN" href="https://chalodham.in/blog/hi/mehandipur-balaji-yatra-guide"/>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://chalodham.in/blog/mehandipur-balaji-travel-guide"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chalodham.in/blog/mehandipur-balaji-travel-guide"/>
+  </url>
 </urlset>

@@ -1,7 +1,12 @@
 User-agent: *
 Allow: /
+Disallow: /admin/
+Disallow: /api/
 
 User-agent: Googlebot
 Allow: /
+Disallow: /admin/
+Disallow: /api/
 
 Sitemap: https://chalodham.in/sitemap.xml
+Sitemap: https://chalodham.in/sitemap-blog.php
