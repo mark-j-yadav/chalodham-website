@@ -1,0 +1,1 @@
+import{t as e}from"./NameReportView-65ScDsxg.js";var t=e;export{t as component};
