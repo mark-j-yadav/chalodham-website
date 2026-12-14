@@ -1,0 +1,1 @@
+import{t as e}from"./tools-m1Iwxwcl.js";var t=e;export{t as component};
