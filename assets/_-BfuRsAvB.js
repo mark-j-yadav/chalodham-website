@@ -1,0 +1,1 @@
+import{q as e}from"./index-BONubhss.js";var t=e;export{t as component};
