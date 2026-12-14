@@ -1,1 +1,0 @@
-import{o as e}from"./tools-BRiPBQfQ.js";var t=e;export{t as component};
