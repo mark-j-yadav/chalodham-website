@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0.0",
+  "protocolVersion": "2025-06-18",
+  "name": "in.chalodham/site",
+  "title": "ChaloDham",
+  "description": "Read-only guide to ChaloDham pages and a Chaldean name number. It does not take payment and does not promise an outcome.",
+  "websiteUrl": "https://chalodham.in/",
+  "documentationUrl": "https://chalodham.in/llms.txt",
+  "iconUrl": "https://chalodham.in/favicon.svg",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://chalodham.in/mcp/"
+  },
+  "serverInfo": {
+    "name": "in.chalodham/site",
+    "title": "ChaloDham",
+    "version": "1.0.0"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "site_pages",
+      "description": "List the main public ChaloDham pages."
+    },
+    {
+      "name": "name_number",
+      "description": "Chaldean compound and root for a name written in Latin letters."
+    }
+  ]
+}

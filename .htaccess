@@ -1,37 +1,16 @@
-Options -Indexes
-RewriteEngine On
-RewriteBase /
-
-<Files "razorpay-config.php">
-  Require all denied
-</Files>
+AddType text/markdown .md
 
 <IfModule mod_headers.c>
-  Header set X-Content-Type-Options "nosniff"
-  Header set X-Frame-Options "SAMEORIGIN"
-  Header set Referrer-Policy "strict-origin-when-cross-origin"
-  Header set Permissions-Policy "camera=(), microphone=(), geolocation=()"
-  Header set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+  SetEnvIf Request_URI "^/$" cd_home
+  Header always set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\"" env=cd_home
 </IfModule>
 
-RewriteCond %{HTTP_HOST} ^www\.chalodham\.in$ [NC]
-RewriteRule ^ https://chalodham.in%{REQUEST_URI} [L,R=301]
-
-RewriteCond %{REQUEST_FILENAME} -f [OR]
-RewriteCond %{REQUEST_FILENAME} -d
-RewriteRule ^ - [L]
-
-RewriteRule ^blog/hi/([a-z0-9-]{3,160})/?$ /api/blog-render.php?lang=hi&slug=$1 [L,QSA]
-RewriteRule ^blog/([a-z0-9-]{3,160})/?$ /api/blog-render.php?lang=en&slug=$1 [L,QSA]
-
-DirectoryIndex index.html
-
-<IfModule mod_expires.c>
-  ExpiresActive On
-  ExpiresByType text/css "access plus 30 days"
-  ExpiresByType application/javascript "access plus 30 days"
-  ExpiresByType image/jpeg "access plus 30 days"
-  ExpiresByType image/png "access plus 30 days"
-  ExpiresByType image/svg+xml "access plus 30 days"
-  ExpiresByType image/webp "access plus 30 days"
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteRule ^$ /index.md [L]
 </IfModule>
+
+<Files "index.md">
+  ForceType text/markdown
+</Files>

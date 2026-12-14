@@ -1,0 +1,1 @@
+import{t as e}from"./NameReportView-B20v4YuQ.js";var t=e;export{t as component};

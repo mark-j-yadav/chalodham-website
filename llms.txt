@@ -1,0 +1,46 @@
+# ChaloDham
+
+> Mathura and Vrindavan travel, plus a personal name-numerology report. Official site: https://chalodham.in
+
+ChaloDham plans a Braj journey (taxi from Mathura Junction, a stay, and a darshan order) and sells a 24-page personal name numerology PDF for ₹199. The free preview shows Mulank, Bhagyank and the Chaldean name number. The paid PDF adds the Pythagorean count, a spelling comparison and a 30-day note. It does not promise money, a job, or a wedding.
+
+## Key pages
+
+- [Home](https://chalodham.in/): What ChaloDham does
+- [Markdown home](https://chalodham.in/index.md): The same overview, as Markdown
+- [Name numerology](https://chalodham.in/name-numerology): Personal name report, ₹199
+- [Name calculator](https://chalodham.in/name-numerology/calculator): Free name-number form
+- [Kundli](https://chalodham.in/kundli): Birth chart
+- [Kundli 2027](https://chalodham.in/kundli/2027): Year note
+- [Kundli matching](https://chalodham.in/kundli-matching): Match two charts
+- [Panchang](https://chalodham.in/panchang): Daily panchang
+- [Rashifal](https://chalodham.in/rashifal): Horoscope
+- [Vastu](https://chalodham.in/vastu): Vastu notes
+- [Mathura Vrindavan package](https://chalodham.in/mathura-vrindavan-tour-package): Tour package
+- [Taxi](https://chalodham.in/taxi): Station and local cabs
+- [Hotels](https://chalodham.in/hotels): Stay help
+- [Destinations](https://chalodham.in/destinations): Mathura, Vrindavan, Gokul, Barsana, Govardhan
+- [Darshan](https://chalodham.in/darshan): Temple plan
+- [Packages](https://chalodham.in/packages): Yatra packages
+- [Guide](https://chalodham.in/guide): Practical guide
+- [Festivals](https://chalodham.in/festivals): Braj dates
+- [Store](https://chalodham.in/store): Malas and yantras
+- [Journal](https://chalodham.in/journal): Travel notes
+- [Blog](https://chalodham.in/blog): Longer guides
+- [About](https://chalodham.in/about): Who runs the site
+- [Contact](https://chalodham.in/contact): WhatsApp and phone
+- [Privacy](https://chalodham.in/privacy-policy): Privacy policy
+- [Terms](https://chalodham.in/terms): Terms
+
+## Agent tools
+
+- Browser tool `site_pages`: list these pages
+- Browser tool `name_number`: Chaldean compound and root for a Latin spelling
+- MCP card: https://chalodham.in/.well-known/mcp/server-card.json
+- MCP endpoint: https://chalodham.in/mcp/
+
+## Contact
+
+- WhatsApp: https://wa.me/919358595763
+- Phone: +91 93585 95763
+- Email: hello@chalodham.in

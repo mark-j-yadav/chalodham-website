@@ -1,0 +1,1 @@
+import{s as e}from"./tools-BAlHNMWz.js";var t=e;export{t as component};
