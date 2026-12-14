@@ -1,1 +1,0 @@
-import{n as e}from"./NameReportView-D5ordYJd.js";var t=e;export{t as component};
