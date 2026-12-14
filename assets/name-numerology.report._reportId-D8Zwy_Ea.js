@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-NZYk81nU.js";import{t}from"./index-CAwuViqC.js";import{n}from"./NameReportView-DGgVdD1f.js";var r=e();function i(){let{reportId:e}=t.useParams();return(0,r.jsx)(n,{reportId:e})}export{i as component};
