@@ -1,1 +1,0 @@
-import{o as e}from"./tools-D08IRFBy.js";var t=e;export{t as component};

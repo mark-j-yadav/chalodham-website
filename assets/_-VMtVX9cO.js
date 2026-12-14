@@ -1,0 +1,1 @@
+import{J as e}from"./index-DaRCJ1np.js";var t=e;export{t as component};
