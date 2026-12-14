@@ -1,0 +1,1 @@
+import{a as e}from"./tools-TK5Hj5VF.js";var t=e;export{t as component};
