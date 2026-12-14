@@ -1,0 +1,1 @@
+import{J as e}from"./index-BirtwwBW.js";var t=e;export{t as component};
