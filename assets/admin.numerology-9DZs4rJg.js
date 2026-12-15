@@ -1,0 +1,1 @@
+import{t as e}from"./NameReportView-CcgONB2S.js";var t=e;export{t as component};

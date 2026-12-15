@@ -9,6 +9,7 @@ ChaloDham plans a Braj journey (taxi from Mathura Junction, a stay, and a darsha
 - [Home](https://chalodham.in/): What ChaloDham does
 - [Markdown home](https://chalodham.in/index.md): The same overview, as Markdown
 - [Name numerology](https://chalodham.in/name-numerology): Personal name report, ₹199
+- [Manual kundali](https://chalodham.in/manual-kundali): A person studies the birth chart, ₹599. Not an automated report.
 - [Name calculator](https://chalodham.in/name-numerology/calculator): Free name-number form
 - [Kundli](https://chalodham.in/kundli): Birth chart
 - [Kundli 2027](https://chalodham.in/kundli/2027): Year note

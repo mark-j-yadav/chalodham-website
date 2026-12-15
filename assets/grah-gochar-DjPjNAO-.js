@@ -1,0 +1,1 @@
+import{t as e}from"./tools-B_GA4RiZ.js";var t=e;export{t as component};

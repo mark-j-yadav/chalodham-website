@@ -1,0 +1,1 @@
+import{Y as e}from"./index-BIGo_YXc.js";var t=e;export{t as component};

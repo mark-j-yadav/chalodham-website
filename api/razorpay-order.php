@@ -23,7 +23,7 @@ if (!cd_rate_limit("kundli_order", 8, 600)) {
 
 $cfg = require __DIR__ . "/razorpay-config.php";
 $json = json_decode(file_get_contents("php://input") ?: "{}", true);
-$plan = is_array($json) && in_array($json["plan"] ?? "", ["family", "report", "name"], true) ? $json["plan"] : "single";
+$plan = is_array($json) && in_array($json["plan"] ?? "", ["family", "report", "name", "manual"], true) ? $json["plan"] : "single";
 $chart = is_array($json) && is_array($json["chart"] ?? null) ? $json["chart"] : [];
 if ($plan === "report" && !cd_chart_valid($chart)) {
   http_response_code(400);
@@ -37,13 +37,23 @@ if ($plan === "name" && (strlen($nameNote) < 2 || strlen($nameNote) > 80 || !pre
   echo json_encode(["ok" => false, "error" => "name"]);
   exit;
 }
-$amount = $plan === "name" ? 19900 : ($plan === "report" ? 29900 : ($plan === "family" ? 9900 : 2900));
-$notes = ["product" => $plan === "name" ? "name_report" : ($plan === "report" ? "kundli_report" : ($plan === "family" ? "kundli_family" : "kundli_single"))];
+if ($plan === "manual") {
+  $manualName = trim((string) ($json["name"] ?? ""));
+  $manualDob = (string) ($json["dob"] ?? "");
+  $manualPhone = preg_replace("/\D/", "", (string) ($json["phone"] ?? "")) ?? "";
+  if (strlen($manualName) < 2 || strlen($manualName) > 80 || !preg_match("/^\d{4}-\d{2}-\d{2}$/", $manualDob) || strlen($manualPhone) < 10 || strlen($manualPhone) > 15) {
+    http_response_code(400);
+    echo json_encode(["ok" => false, "error" => "manual"]);
+    exit;
+  }
+}
+$amount = $plan === "manual" ? 59900 : ($plan === "name" ? 19900 : ($plan === "report" ? 29900 : ($plan === "family" ? 9900 : 2900)));
+$notes = ["product" => $plan === "manual" ? "manual_kundali" : ($plan === "name" ? "name_report" : ($plan === "report" ? "kundli_report" : ($plan === "family" ? "kundli_family" : "kundli_single")))];
 if ($plan === "report") {
   $notes["chart_hash"] = cd_chart_hash($chart);
 }
-if ($plan === "name") {
-  $notes["person"] = $nameNote;
+if ($plan === "name" || $plan === "manual") {
+  $notes["person"] = $plan === "manual" ? $manualName : $nameNote;
 }
 $payload = json_encode([
   "amount" => $amount,
